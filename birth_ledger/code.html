@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1033">
+  <meta name="description" content="กรอกวัน เวลา และสถานที่เกิดเพื่อผูกดวงและคำนวณดาวใจ 84 แบบ">
+  <title>เปิดสมุดดาวใจ · Smile Cat Destiny</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&amp;family=Noto+Serif+Thai:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style data-stitch-css-vh="9d9bfbaabff4d90c===
+    :root { color-scheme: dark; font-family: &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 100vh; background: #080b27; color: #fff5d6; }
+    body::before { content: &#34;&#34;; position: fixed; inset: -30px; background: url(&#34;https://lh3.googleusercontent.com/aida/ALJJyrBIeRpa8qeGkIp496MeH6YkYPQ4hmqXEwNjeAgU7GeKG62p9K-bq4G01woBQ7xtjVlmAd1WEsMXvNBBxKMx0YIF4wMUirG0KC455RJ-mMrVe7B5BDkXe2SsKTpI83M-SaXOzlNnfA2jkybwfhymDWb5Ulw2oJJgG0bFC6kaouTnB7FbqjxuyVkOLmA_ZRwtGn9RaLIsHdjHjVOaHAzROPDG3yGUn07eXyBoSvEMZjP9cx-bAiataqOnfzw&#34;) center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 100vh; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 &#34;Noto Serif Thai&#34;, Georgia, serif; color: #ffdea0; text-shadow: 0 2px 9px #11071b, 0 0 10px #a6773b; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: #f4e5ca; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: 0 2px 5px #06051e; }
+    .message { position: absolute; top: 43.3%; left: 12%; width: 76%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #110d2a18; }
+    .field:focus-within { background: #1a1439a9; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 &#34;Noto Sans Thai&#34;, Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.month::after { content: &#34;⌄&#34;; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .time { left: 11.6%; top: 61.5%; width: 76.8%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: #3e1c15; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: 0 1px #fff2bf; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; border: 0; border-radius: 50%; background: transparent; color: transparent; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+  ">
+    :root { color-scheme: dark; font-family: "Noto Sans Thai", Tahoma, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-width: 300px; min-height: 884px; background: #080b27; color: #fff5d6; }
+    body::before { content: ""; position: fixed; inset: -30px; background: url("https://lh3.googleusercontent.com/aida/ALJJyrBIeRpa8qeGkIp496MeH6YkYPQ4hmqXEwNjeAgU7GeKG62p9K-bq4G01woBQ7xtjVlmAd1WEsMXvNBBxKMx0YIF4wMUirG0KC455RJ-mMrVe7B5BDkXe2SsKTpI83M-SaXOzlNnfA2jkybwfhymDWb5Ulw2oJJgG0bFC6kaouTnB7FbqjxuyVkOLmA_ZRwtGn9RaLIsHdjHjVOaHAzROPDG3yGUn07eXyBoSvEMZjP9cx-bAiataqOnfzw") center / cover no-repeat; filter: blur(24px) brightness(.32); z-index: -1; }
+    main { min-height: 884px; display: grid; place-items: center; }
+    .scene { position: relative; isolation: isolate; width: min(100%, 480px); height: max(177.68vw, 680px); max-height: 853px; overflow: hidden; box-shadow: 0 0 60px #050615b8; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events: none; }
+    h1 { position: absolute; top: 35.6%; left: 9%; width: 82%; margin: 0; text-align: center; font: 700 clamp(21px, 5.1vw, 28px)/1.25 "Noto Serif Thai", Georgia, serif; color: #ffdea0; text-shadow: 0 2px 9px #11071b, 0 0 10px #a6773b; }
+    .intro { position: absolute; top: 39.4%; left: 11%; width: 78%; margin: 0; text-align: center; color: #f4e5ca; font-size: clamp(12px, 3vw, 15px); line-height: 1.4; text-shadow: 0 2px 5px #06051e; }
+    .message { position: absolute; top: 43.3%; left: 12%; width: 76%; margin: 0; text-align: center; font-size: clamp(11px, 2.8vw, 13px); color: #ffdda5; line-height: 1.25; text-shadow: 0 2px 5px #09051d; }
+    .field { position: absolute; height: max(5.4%, 44px); display: flex; flex-direction: column; justify-content: center; padding: 2px 11px; border-radius: 20px; background: #110d2a18; }
+    .field:focus-within { background: #1a1439a9; outline: 2px solid #fff0b3; outline-offset: -1px; box-shadow: 0 0 19px #ffcc7788; }
+    .field label { display: block; font-size: clamp(11px, 2.8vw, 13px); line-height: 1.2; color: #e5c99e; white-space: nowrap; }
+    .field input, .field select { width: 100%; border: 0; outline: 0; padding: 0; margin: 0; background: transparent; color: #fff5de; font: 500 clamp(14px, 3.8vw, 18px)/1.2 "Noto Sans Thai", Tahoma, sans-serif; min-width: 0; }
+    .field input::placeholder { color: #bdb3bb; opacity: 1; }
+    .field select { appearance: none; padding-right: 16px; cursor: pointer; }
+    .field select:invalid { color: #bdb3bb; }
+    .field select option { background: #211536; color: #fff5de; }
+    .field.month::after { content: "⌄"; position: absolute; right: 12px; bottom: 7px; font-size: 19px; pointer-events: none; color: #efd5a0; }
+    .day { left: 11.6%; top: 46.8%; width: 36.9%; }
+    .month { left: 51.4%; top: 46.8%; width: 36.9%; }
+    .year { left: 11.6%; top: 54.1%; width: 76.8%; }
+    .time { left: 11.6%; top: 61.5%; width: 76.8%; }
+    .province { left: 11.6%; top: 68.9%; width: 76.8%; }
+    button { font: inherit; cursor: pointer; }
+    .submit { position: absolute; top: 77%; left: 18%; width: 64%; height: 8%; min-height: 54px; border: 0; border-radius: 999px; background: transparent; color: #3e1c15; font-size: clamp(18px, 5vw, 24px); font-weight: 800; text-shadow: 0 1px #fff2bf; }
+    .submit:hover, .submit:focus-visible { outline: 2px solid #fff5c8; outline-offset: 2px; box-shadow: 0 0 25px #ffd273; }
+    .back { position: absolute; top: 2.3%; left: 5%; width: 11%; height: 6%; border: 0; border-radius: 50%; background: transparent; color: transparent; }
+    .back:focus-visible { outline: 3px solid white; }
+    .fineprint { position: absolute; bottom: 7.1%; left: 15%; width: 70%; text-align: center; margin: 0; font-size: clamp(11px, 2.8vw, 13px); color: #d9cee7; text-shadow: 0 2px 6px #090922; }
+    @media (max-width: 360px) { .scene { height: 740px; } .intro { top: 39.8%; } .message { top: 43.8%; } }
+    @media (min-width: 481px) { .scene { height: 853px; } }
+    @media (prefers-reduced-motion: no-preference) { .submit { transition: box-shadow .2s ease, transform .2s ease; } .submit:active { transform: scale(.98); } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="scene" aria-labelledby="title">
+      <img class="art" src="https://lh3.googleusercontent.com/aida/ALJJyrBIeRpa8qeGkIp496MeH6YkYPQ4hmqXEwNjeAgU7GeKG62p9K-bq4G01woBQ7xtjVlmAd1WEsMXvNBBxKMx0YIF4wMUirG0KC455RJ-mMrVe7B5BDkXe2SsKTpI83M-SaXOzlNnfA2jkybwfhymDWb5Ulw2oJJgG0bFC6kaouTnB7FbqjxuyVkOLmA_ZRwtGn9RaLIsHdjHjVOaHAzROPDG3yGUn07eXyBoSvEMZjP9cx-bAiataqOnfzw" alt="มิดไนท์ แมวดำสวมผ้าคลุมดาว ยืนข้างสมุดดวงดาวในห้องหอดูดาวแฟนตาซี">
+      <button class="back" type="button" aria-label="กลับหน้าแรก" onclick="location.assign(&#39;../home/Home.html&#39;)">กลับหน้าแรก</button>
+      <h1 id="title">เปิดสมุดดาวใจของคุณ</h1>
+      <p class="intro">บอกวัน เวลา และสถานที่เกิดให้มิดไนท์รู้จักคุณ ✦</p>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+      <form id="birth-form" novalidate>
+        <div class="field day"><label for="day">วันที่</label><input id="day" name="day" type="number" inputmode="numeric" min="1" max="31" placeholder="เช่น 28" required></div>
+        <div class="field month"><label for="month">เดือน</label><select id="month" name="month" required><option value selected disabled>เลือกเดือน</option><option value="1">มกราคม</option><option value="2">กุมภาพันธ์</option><option value="3">มีนาคม</option><option value="4">เมษายน</option><option value="5">พฤษภาคม</option><option value="6">มิถุนายน</option><option value="7">กรกฎาคม</option><option value="8">สิงหาคม</option><option value="9">กันยายน</option><option value="10">ตุลาคม</option><option value="11">พฤศจิกายน</option><option value="12">ธันวาคม</option></select></div>
+        <div class="field year"><label for="year">ปีเกิด พ.ศ.</label><input id="year" name="year" type="number" inputmode="numeric" min="2400" max="2600" placeholder="เช่น 2537" required></div>
+        <div class="field time"><label for="time">เวลาเกิด</label><input id="time" name="time" type="time" required></div>
+        <div class="field province"><label for="province">จังหวัดที่เกิด</label><input id="province" name="province" type="text" autocomplete="address-level1" list="provinces" placeholder="เช่น กรุงเทพมหานคร" required></div>
+        <datalist id="provinces">
+          <option value="กรุงเทพมหานคร"></option><option value="กระบี่"></option><option value="กาญจนบุรี"></option><option value="กาฬสินธุ์"></option><option value="กำแพงเพชร"></option><option value="ขอนแก่น"></option><option value="จันทบุรี"></option><option value="ฉะเชิงเทรา"></option><option value="ชลบุรี"></option><option value="ชัยนาท"></option><option value="ชัยภูมิ"></option><option value="ชุมพร"></option><option value="เชียงราย"></option><option value="เชียงใหม่"></option><option value="ตรัง"></option><option value="ตราด"></option><option value="ตาก"></option><option value="นครนายก"></option><option value="นครปฐม"></option><option value="นครพนม"></option><option value="นครราชสีมา"></option><option value="นครศรีธรรมราช"></option><option value="นครสวรรค์"></option><option value="นนทบุรี"></option><option value="นราธิวาส"></option><option value="น่าน"></option><option value="บึงกาฬ"></option><option value="บุรีรัมย์"></option><option value="ปทุมธานี"></option><option value="ประจวบคีรีขันธ์"></option><option value="ปราจีนบุรี"></option><option value="ปัตตานี"></option><option value="พระนครศรีอยุธยา"></option><option value="พะเยา"></option><option value="พังงา"></option><option value="พัทลุง"></option><option value="พิจิตร"></option><option value="พิษณุโลก"></option><option value="เพชรบุรี"></option><option value="เพชรบูรณ์"></option><option value="แพร่"></option><option value="ภูเก็ต"></option><option value="มหาสารคาม"></option><option value="มุกดาหาร"></option><option value="แม่ฮ่องสอน"></option><option value="ยโสธร"></option><option value="ยะลา"></option><option value="ร้อยเอ็ด"></option><option value="ระนอง"></option><option value="ระยอง"></option><option value="ราชบุรี"></option><option value="ลพบุรี"></option><option value="ลำปาง"></option><option value="ลำพูน"></option><option value="เลย"></option><option value="ศรีสะเกษ"></option><option value="สกลนคร"></option><option value="สงขลา"></option><option value="สตูล"></option><option value="สมุทรปราการ"></option><option value="สมุทรสงคราม"></option><option value="สมุทรสาคร"></option><option value="สระแก้ว"></option><option value="สระบุรี"></option><option value="สิงห์บุรี"></option><option value="สุโขทัย"></option><option value="สุพรรณบุรี"></option><option value="สุราษฎร์ธานี"></option><option value="สุรินทร์"></option><option value="หนองคาย"></option><option value="หนองบัวลำภู"></option><option value="อ่างทอง"></option><option value="อำนาจเจริญ"></option><option value="อุดรธานี"></option><option value="อุตรดิตถ์"></option><option value="อุทัยธานี"></option><option value="อุบลราชธานี"></option>
+        </datalist>
+        <button class="submit" type="submit">ค้นหาดาวใจของฉัน ✦</button>
+      </form>
+      
+    </section>
+  </main>
+
+  <script>
+    // มาตรฐาน: นิรายนะ (Sidereal Zodiac - Lahiri Ayanamsa), เวลามาตรฐานไทย ICT (UTC+7)
+    const ZODIAC_NAMES = ['เมษ', 'พฤษภ', 'มิถุน', 'กรกฎ', 'สิงห์', 'กันย์', 'ตุลย์', 'พิจิก', 'ธนู', 'มังกร', 'กุมภ์', 'มีน'];
+    // กุมภ์ = 7 (เสาร์), พิจิก = 3 (อังคาร) — ไม่ใช้ราหู (8) เป็นเจ้าเรือนหรือดาวตนุเศษ
+    const RULER = [3, 6, 4, 2, 1, 4, 6, 3, 5, 7, 7, 5];
+    const PLANET_NAMES = { 1: 'อาทิตย์', 2: 'จันทร์', 3: 'อังคาร', 4: 'พุธ', 5: 'พฤหัสบดี', 6: 'ศุกร์', 7: 'เสาร์' };
+
+    const PROVINCE_COORDS = {
+      'กรุงเทพมหานคร': [13.7563, 100.5018], 'กระบี่': [8.0863, 98.9063], 'กาญจนบุรี': [14.0228, 99.5328],
+      'กาฬสินธุ์': [16.4314, 103.5059], 'กำแพงเพชร': [16.4828, 99.5227], 'ขอนแก่น': [16.4322, 102.8236],
+      'จันทบุรี': [12.6114, 102.1039], 'ฉะเชิงเทรา': [13.6904, 101.0780], 'ชลบุรี': [13.3611, 100.9847],
+      'ชัยนาท': [15.1852, 100.1251], 'ชัยภูมิ': [15.8068, 102.0315], 'ชุมพร': [10.4930, 99.1800],
+      'เชียงราย': [19.9105, 99.8406], 'เชียงใหม่': [18.7883, 98.9853], 'ตรัง': [7.5563, 99.6114],
+      'ตราด': [12.2428, 102.5175], 'ตาก': [16.8840, 99.1258], 'นครนายก': [14.2069, 101.2131],
+      'นครปฐม': [13.8196, 100.0643], 'นครพนม': [17.3920, 104.7696], 'นครราชสีมา': [14.9799, 102.0978],
+      'นครศรีธรรมราช': [8.4304, 99.9631], 'นครสวรรค์': [15.7030, 100.1372], 'นนทบุรี': [13.8621, 100.5144],
+      'นราธิวาส': [6.4255, 101.8253], 'น่าน': [18.7756, 100.7730], 'บึงกาฬ': [18.3609, 103.6464],
+      'บุรีรัมย์': [14.9930, 103.1029], 'ปทุมธานี': [14.0208, 100.5250], 'ประจวบคีรีขันธ์': [11.8124, 99.7973],
+      'ปราจีนบุรี': [14.0509, 101.3727], 'ปัตตานี': [6.8695, 101.2505], 'พระนครศรีอยุธยา': [14.3692, 100.5877],
+      'พะเยา': [19.1665, 99.9019], 'พังงา': [8.4501, 98.5255], 'พัทลุง': [7.6167, 100.0740],
+      'พิจิตร': [16.4429, 100.3482], 'พิษณุโลก': [16.8211, 100.2659], 'เพชรบุรี': [13.1119, 99.9398],
+      'เพชรบูรณ์': [16.4190, 101.1591], 'แพร่': [18.1446, 100.1403], 'ภูเก็ต': [7.8804, 98.3923],
+      'มหาสารคาม': [16.1852, 103.3026], 'มุกดาหาร': [16.5453, 104.7235], 'แม่ฮ่องสอน': [19.3020, 97.9654],
+      'ยโสธร': [15.7926, 104.1453], 'ยะลา': [6.5411, 101.2804], 'ร้อยเอ็ด': [16.0538, 103.6520],
+      'ระนอง': [9.9529, 98.6085], 'ระยอง': [12.6814, 101.2816], 'ราชบุรี': [13.5283, 99.8134],
+      'ลพบุรี': [14.7995, 100.6534], 'ลำปาง': [18.2888, 99.4909], 'ลำพูน': [18.5745, 99.0087],
+      'เลย': [17.4860, 101.7223], 'ศรีสะเกษ': [15.1186, 104.3220], 'สกลนคร': [17.1546, 104.1348],
+      'สงขลา': [7.1756, 100.6143], 'สตูล': [6.6238, 100.0674], 'สมุทรปราการ': [13.5991, 100.5998],
+      'สมุทรสงคราม': [13.4098, 100.0023], 'สมุทรสาคร': [13.5475, 100.2744], 'สระแก้ว': [13.8240, 102.0646],
+      'สระบุรี': [14.5289, 100.9101], 'สิงห์บุรี': [14.8936, 100.3967], 'สุโขทัย': [17.0056, 99.8264],
+      'สุพรรณบุรี': [14.4745, 100.1177], 'สุราษฎร์ธานี': [9.1382, 99.3217], 'สุรินทร์': [14.8829, 103.4937],
+      'หนองคาย': [17.8783, 102.7413], 'หนองบัวลำภู': [17.2218, 102.4260], 'อ่างทอง': [14.5896, 100.4551],
+      'อำนาจเจริญ': [15.8657, 104.6258], 'อุดรธานี': [17.4138, 102.7872], 'อุตรดิตถ์': [17.6201, 100.0993],
+      'อุทัยธานี': [15.3835, 100.0246], 'อุบลราชธานี': [15.2448, 104.8473]
+    };
+
+    const PROVINCE_ALIASES = {
+      'กรุงเทพ': 'กรุงเทพมหานคร', 'กทม': 'กรุงเทพมหานคร', 'bangkok': 'กรุงเทพมหานคร',
+      'อยุธยา': 'พระนครศรีอยุธยา', 'โคราช': 'นครราชสีมา', 'chiangmai': 'เชียงใหม่', 'phuket': 'ภูเก็ต'
+    };
+
+    function resolveProvinceCoords(rawProvince) {
+      const cleaned = rawProvince.trim().replace(/^(จังหวัด|จ\.)\s*/u, '');
+      const normalized = cleaned.toLocaleLowerCase('th').replace(/[\s.ฯ]/g, '');
+      if (PROVINCE_COORDS[cleaned]) return PROVINCE_COORDS[cleaned];
+      if (PROVINCE_ALIASES[normalized]) return PROVINCE_COORDS[PROVINCE_ALIASES[normalized]];
+      for (const [name, coords] of Object.entries(PROVINCE_COORDS)) {
+        if (name.toLocaleLowerCase('th').replace(/[\s.ฯ]/g, '') === normalized) return coords;
+      }
+      return null;
+    }
+
+    const RAD = Math.PI / 180;
+    const DEG = 180 / Math.PI;
+    const norm360 = (deg) => ((deg % 360) + 360) % 360;
+
+    function solveKepler(Mdeg, e) {
+      let E = Mdeg + DEG * e * Math.sin(Mdeg * RAD) * (1 + e * Math.cos(Mdeg * RAD));
+      for (let i = 0; i < 4; i++) {
+        E -= (E - DEG * e * Math.sin(E * RAD) - Mdeg) / (1 - e * Math.cos(E * RAD));
+      }
+      return E;
+    }
+
+    function castSiderealChart(yearCE, month, day, hourLocal, minuteLocal, latDeg, lonDeg) {
+      const utHours = hourLocal + minuteLocal / 60 - 7; // ICT (UTC+7) -> UT
+      const a = Math.floor((14 - month) / 12);
+      const y2 = yearCE + 4800 - a;
+      const m2 = month + 12 * a - 3;
+      const jdn = day + Math.floor((153 * m2 + 2) / 5) + 365 * y2 + Math.floor(y2 / 4) - Math.floor(y2 / 100) + Math.floor(y2 / 400) - 32045;
+      const jd = jdn + (utHours - 12) / 24;
+      const T = (jd - 2451545.0) / 36525.0;
+      const d = jd - 2451543.5;
+
+      // Lahiri Ayanamsa (J2000 = 23.853°, precession ~50.29"/year)
+      const ayanamsa = 23.853 + (jd - 2451545.0) * (50.29 / 3600 / 365.25);
+
+      // Ascendant (ลัคนา)
+      const gmst = norm360(280.46061837 + 360.98564736629 * (jd - 2451545.0) + 0.000387933 * T * T);
+      const lst = norm360(gmst + lonDeg);
+      const eps = (23.4393 - 0.0130 * T) * RAD;
+      const lat = latDeg * RAD;
+      const ramc = lst * RAD;
+      const ascTrop = norm360(Math.atan2(Math.cos(ramc), -Math.sin(ramc) * Math.cos(eps) - Math.tan(lat) * Math.sin(eps)) * DEG);
+      const ascIndex = Math.floor(norm360(ascTrop - ayanamsa) / 30);
+
+      // Sun (1)
+      const wSun = 282.9404 + 4.70935e-5 * d;
+      const eSun = 0.016709 - 1.151e-9 * d;
+      const MSun = norm360(356.0470 + 0.9856002585 * d);
+      const ESun = solveKepler(MSun, eSun);
+      const xvSun = Math.cos(ESun * RAD) - eSun;
+      const yvSun = Math.sqrt(1 - eSun * eSun) * Math.sin(ESun * RAD);
+      const vSun = Math.atan2(yvSun, xvSun) * DEG;
+      const rSun = Math.hypot(xvSun, yvSun);
+      const lonSun = norm360(vSun + wSun);
+      const xs = rSun * Math.cos(lonSun * RAD);
+      const ys = rSun * Math.sin(lonSun * RAD);
+
+      // Moon (2) + main perturbations + Rahu (8 Mean Node)
+      const NMoon = norm360(125.1228 - 0.0529538083 * d);
+      const iMoon = 5.1454;
+      const wMoon = norm360(318.0634 + 0.1643573223 * d);
+      const aMoon = 60.2666;
+      const eMoon = 0.054900;
+      const MMoon = norm360(115.3654 + 13.0649929509 * d);
+      const EMoon = solveKepler(MMoon, eMoon);
+      const xvm = aMoon * (Math.cos(EMoon * RAD) - eMoon);
+      const yvm = aMoon * Math.sqrt(1 - eMoon * eMoon) * Math.sin(EMoon * RAD);
+      const vm = Math.atan2(yvm, xvm) * DEG;
+      const rm = Math.hypot(xvm, yvm);
+      const xhm = rm * (Math.cos(NMoon * RAD) * Math.cos((vm + wMoon) * RAD) - Math.sin(NMoon * RAD) * Math.sin((vm + wMoon) * RAD) * Math.cos(iMoon * RAD));
+      const yhm = rm * (Math.sin(NMoon * RAD) * Math.cos((vm + wMoon) * RAD) + Math.cos(NMoon * RAD) * Math.sin((vm + wMoon) * RAD) * Math.cos(iMoon * RAD));
+      let lonMoon = norm360(Math.atan2(yhm, xhm) * DEG);
+      const Lm = norm360(NMoon + wMoon + MMoon);
+      const D = norm360(Lm - lonSun);
+      const F = norm360(Lm - NMoon);
+      lonMoon = norm360(lonMoon - 1.274 * Math.sin((MMoon - 2 * D) * RAD) + 0.658 * Math.sin(2 * D * RAD) - 0.186 * Math.sin(MSun * RAD) - 0.059 * Math.sin((2 * MMoon - 2 * D) * RAD) - 0.057 * Math.sin((MMoon - 2 * D + MSun) * RAD) + 0.053 * Math.sin((MMoon + 2 * D) * RAD) + 0.046 * Math.sin((2 * D - MSun) * RAD) + 0.041 * Math.sin((MMoon - MSun) * RAD) - 0.035 * Math.sin(D * RAD) - 0.031 * Math.sin((MMoon + MSun) * RAD) - 0.015 * Math.sin((2 * F - 2 * D) * RAD));
+
+      const geoPlanetLon = (N, i, w, aOrb, eOrb, Mdeg) => {
+        const M = norm360(Mdeg);
+        const E = solveKepler(M, eOrb);
+        const xv = aOrb * (Math.cos(E * RAD) - eOrb);
+        const yv = aOrb * Math.sqrt(1 - eOrb * eOrb) * Math.sin(E * RAD);
+        const v = Math.atan2(yv, xv) * DEG;
+        const r = Math.hypot(xv, yv);
+        const xh = r * (Math.cos(N * RAD) * Math.cos((v + w) * RAD) - Math.sin(N * RAD) * Math.sin((v + w) * RAD) * Math.cos(i * RAD));
+        const yh = r * (Math.sin(N * RAD) * Math.cos((v + w) * RAD) + Math.cos(N * RAD) * Math.sin((v + w) * RAD) * Math.cos(i * RAD));
+        return norm360(Math.atan2(yh + ys, xh + xs) * DEG);
+      };
+
+      const lonMars = geoPlanetLon(49.5574 + 2.11081e-5 * d, 1.8497 - 1.78e-8 * d, 286.5016 + 2.92961e-5 * d, 1.523688, 0.093405 + 2.516e-9 * d, 18.6021 + 0.5240207766 * d);
+      const lonMercury = geoPlanetLon(48.3313 + 3.24587e-5 * d, 7.0047 + 5.00e-8 * d, 29.1241 + 1.01444e-5 * d, 0.387098, 0.205635 + 5.59e-10 * d, 168.6562 + 4.0923344368 * d);
+      const lonJupiter = geoPlanetLon(100.4542 + 2.76854e-5 * d, 1.3030 - 1.557e-7 * d, 273.8777 + 1.64505e-5 * d, 5.20256, 0.048498 + 4.469e-9 * d, 19.8950 + 0.0830853001 * d);
+      const lonVenus = geoPlanetLon(76.6799 + 2.46590e-5 * d, 3.3946 + 2.75e-8 * d, 54.8910 + 1.38374e-5 * d, 0.723330, 0.006773 - 1.302e-9 * d, 48.0052 + 1.6021302244 * d);
+      const lonSaturn = geoPlanetLon(113.6634 + 2.38980e-5 * d, 2.4886 - 1.081e-7 * d, 339.3939 + 2.97661e-5 * d, 9.55475, 0.055546 - 9.499e-9 * d, 316.9670 + 0.0334442282 * d);
+
+      const signOf = (lon) => Math.floor(norm360(lon - ayanamsa) / 30);
+
+      return {
+        ascIndex,
+        planetSign: {
+          1: signOf(lonSun),
+          2: signOf(lonMoon),
+          3: signOf(lonMars),
+          4: signOf(lonMercury),
+          5: signOf(lonJupiter),
+          6: signOf(lonVenus),
+          7: signOf(lonSaturn),
+          8: signOf(NMoon) // คงข้อมูลราหูไว้สำหรับอ่านดวงส่วนอื่น แต่ไม่ใช้ใน RULER หรือหาร 7
+        }
+      };
+    }
+
+    function calculateHeartStar({ ascIndex, planetSign }) {
+      const isValidSign = (v) => Number.isInteger(v) && v >= 0 && v <= 11;
+      if (!isValidSign(ascIndex) || !planetSign) {
+        return { ok: false, error: 'ข้อมูลลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const firstPlanet = RULER[ascIndex];
+      const firstSign = planetSign[firstPlanet];
+      if (!isValidSign(firstSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนลัคนาไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const count1 = ((firstSign - ascIndex + 12) % 12) + 1;
+      const secondPlanet = RULER[firstSign];
+      const secondSign = planetSign[secondPlanet];
+      if (!isValidSign(secondSign)) {
+        return { ok: false, error: 'ตำแหน่งดาวเจ้าเรือนช่วงที่ 2 ไม่ครบ จึงไม่สามารถคำนวณดาวใจได้' };
+      }
+      const count2 = ((secondSign - firstSign + 12) % 12) + 1;
+      const remainder = (count1 * count2) % 7;
+      const heartPlanet = remainder === 0 ? 7 : remainder;
+      const typeNumber = ascIndex * 7 + heartPlanet;
+      return {
+        ok: true,
+        ascIndex,
+        ascName: ZODIAC_NAMES[ascIndex],
+        firstPlanet,
+        firstSign,
+        count1,
+        secondPlanet,
+        secondSign,
+        count2,
+        remainder,
+        heartPlanet,
+        heartPlanetName: PLANET_NAMES[heartPlanet],
+        typeNumber
+      };
+    }
+
+    window.calculateHeartStar = calculateHeartStar;
+    window.castSiderealChart = castSiderealChart;
+
+    const form = document.getElementById('birth-form');
+    const message = document.getElementById('message');
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const value = (name) => form.elements.namedItem(name).value;
+      const day = Number(value('day')), month = Number(value('month')), beYear = Number(value('year'));
+      const time = value('time'), province = value('province').trim();
+      if (!day || !month || !beYear || !time || !province) {
+        message.textContent = 'กรอกข้อมูลให้ครบก่อนนะ ✦';
+        form.querySelector(':invalid')?.focus();
+        return;
+      }
+      const year = beYear - 543;
+      const date = new Date(year, month - 1, day);
+      if (beYear < 2400 || beYear > 2600 || date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+        message.textContent = 'วันที่หรือปีเกิดไม่ถูกต้อง ลองตรวจอีกครั้ง';
+        form.day.focus();
+        return;
+      }
+      const [hourStr, minStr] = time.split(':');
+      const hour = Number(hourStr), minute = Number(minStr);
+      if (!Number.isInteger(hour) || !Number.isInteger(minute)) {
+        message.textContent = 'เวลาเกิดไม่ถูกต้อง ลองตรวจอีกครั้ง';
+        form.time.focus();
+        return;
+      }
+      const coords = resolveProvinceCoords(province);
+      if (!coords) {
+        message.textContent = 'ไม่พบพิกัดจังหวัดนี้ ลองเลือกจังหวัดจากรายการ';
+        form.province.focus();
+        return;
+      }
+
+      const chart = castSiderealChart(year, month, day, hour, minute, coords[0], coords[1]);
+      const result = calculateHeartStar(chart);
+      if (!result.ok) {
+        message.textContent = result.error;
+        return;
+      }
+      location.assign(`../star-detail/StarDetail.html?id=${result.typeNumber}`);
+    });
+  </script>
+</body></html>
